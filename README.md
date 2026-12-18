@@ -19,7 +19,7 @@ Server = https://repo.sving1024.top/archlinux/
 And import my pubkey:
 
 ```Bash
-sudo pacman-key --recv-keys B3D5A089ABA053169C5FED50E3B24814F9927AFB && sudo pacman-key --lsign-key sving1024@outlook.com 
+sudo pacman-key --recv-keys 574AD41CA80916A62D3937A34C1AAAB936D8BE59 && sudo pacman-key --lsign-key sving1024@outlook.com 
 ```
 
 Then, run `sudo pacman -Syu` to update the repository and upgrade the system.
